@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 448" width="400" height="448" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8ff2e"/>
+      <stop offset="100%" stop-color="#59691a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="448" fill="url(#bg)"/>
+  <g fill="#08080a" opacity="0.88">
+    <circle cx="200" cy="176" r="76"/>
+    <path d="M62 448c0-76 62-138 138-138s138 62 138 138z"/>
+  </g>
+  <g fill="none" stroke="#08080a" stroke-width="2" opacity="0.25">
+    <path d="M0 96h400M0 320h400M96 0v448M304 0v448"/>
+  </g>
+  <text x="24" y="424" font-family="Arial Narrow, Impact, sans-serif" font-size="26" letter-spacing="4" fill="#08080a" opacity="0.7">UV</text>
+</svg>
