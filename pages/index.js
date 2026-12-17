@@ -13,7 +13,7 @@ import Footer from '../components/Footer'
 import { marqueeWords, profile } from '../lib/data'
 
 const description =
-  'Utkarsh Vats — software engineer working in computer vision, machine learning and full-stack systems. CSE at PES University, currently interning at SellerApp.'
+  'Utkarsh Vats, software engineer working on backend systems, API security and machine learning. CSE at PES University.'
 
 export default function Home() {
   return (
@@ -40,7 +40,7 @@ export default function Home() {
         <Hero />
         <Marquee words={marqueeWords} />
         <About />
-        <Marquee words={['Open to work', 'Internships', 'AI / ML', 'Backend', 'Bengaluru']} alt />
+        <Marquee words={['Open to work', 'Internships', 'Backend', 'Security', 'AI / ML', 'Bengaluru']} alt />
         <Stack />
         <Projects />
         <Experience />

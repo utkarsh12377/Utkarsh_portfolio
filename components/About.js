@@ -4,7 +4,7 @@ import { profile } from '../lib/data'
 const facts = [
   { k: 'Based', v: profile.location },
   { k: 'Study', v: profile.education },
-  { k: 'Focus', v: 'CV · ML · Backend' },
+  { k: 'Focus', v: 'Backend · Security · CV · ML' },
   { k: 'Pronouns', v: profile.pronouns },
 ]
 
@@ -30,9 +30,11 @@ export default function About() {
 
             <div className="about-body">
               <p>
-                Right now I&apos;m building Glossa, a real-time Sign Language → Text translator
-                using MediaPipe landmarks and a trained classifier, and shipping full-stack
-                features at SellerApp in Go and AngularJS.
+                Most recently I built SentinelGate, a security gateway that sits in front of an
+                API and checks every request. I wrote an attack simulator to test it, and it
+                blocked all 14 attacks. Before that I shipped full-stack features at SellerApp in
+                Go and AngularJS, and built Glossa, a real-time sign language translator using
+                MediaPipe landmarks.
               </p>
               <p>
                 Along the way I&apos;ve written a blockchain from scratch in Go, an ATS resume

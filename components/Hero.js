@@ -86,8 +86,9 @@ export default function Hero() {
 
         <p className="hero-lede" style={{ marginTop: 'clamp(1.5rem, 3vw, 2.25rem)' }}>
           <strong>{profile.role}</strong> working across{' '}
-          <strong>computer vision, machine learning and full-stack systems</strong>. Currently
-          interning at SellerApp and studying CSE at PES University.
+          <strong>backend systems, API security and machine learning</strong>. Studying CSE at
+          PES University, Technical Head at Weal, and most recently a full-stack intern at
+          SellerApp.
         </p>
 
         <div className="hero-cta">
